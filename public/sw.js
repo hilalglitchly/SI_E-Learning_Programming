@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eforvm-static-v2';
+const CACHE_NAME = 'eforvm-static-v8';
 const PRECACHE_URLS = [
     '/offline.html',
     '/manifest.webmanifest',
